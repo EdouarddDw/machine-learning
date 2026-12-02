@@ -6,3 +6,10 @@
 
 # Data files
 *.csv
+# Saved Keras models and checkpoints
+*.keras
+*.h5
+checkpoints/# Saved Keras models and checkpoints
+*.keras
+*.h5
+checkpoints/
